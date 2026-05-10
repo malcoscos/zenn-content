@@ -1,3 +1,11 @@
+---
+title: NAT, NAPTの仕組みを理解
+emoji: ✒
+type: tech
+topics: [Network, Linux, kernel, tech]
+published: true
+---
+
 ## 本記事の目的
 - 普段は実際に何が起きているのかを意識せずに使用しているNAT, NAPTの仕組みを理解する
 - NAT, NAPTでアドレス変換を発生させるだけでなく、kernel内でセッションの管理がどこでどのように行われているのかも確認する
